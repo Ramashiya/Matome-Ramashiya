@@ -1,1 +1,1 @@
-# Matome-Ramashiya
+Cybersecurity Learner focused on SOC operations. I have a strong technical foundation from tertiary tech projects and am currently applying that logic to hands-on threat detection, incident response, and security monitoring.
